@@ -13,6 +13,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Python**: https://www.learnpython.org/. Free interactive Python tutorials for beginners.
 - **freeCodeCamp**: https://www.freecodecamp.org/. Free coding lessons and practice projects for people starting out with web development.
 - **MDN Web Docs**: https://developer.mozilla.org/. Free reference and learning guides for HTML, CSS, JavaScript, and web APIs, kept by Mozilla and used by web developers every day.
+- **LeetCode**: https://leetcode.com. Free coding practice with thousands of problems and weekly contests for people preparing for job interviews and sharpening problem solving skills.
 
 ## Best Books for Learning
 
@@ -30,4 +31,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Khan Academy**: https://www.khanacademy.org. Free video lessons and practice exercises for math, science, and programming that anyone can learn at their own pace.
 
 ---
-Last updated: 2026-11-29.
+Last updated: 2026-11-30.
