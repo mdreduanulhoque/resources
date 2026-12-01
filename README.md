@@ -25,6 +25,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 
 - **TLDR**: https://tldr.tech. Free daily email with short summaries of the most interesting stories in tech, startups, and programming, so you can stay current in a few minutes each morning.
 - **Morning Brew**: https://www.morningbrew.com. Free daily email that covers business, tech, and finance news in a short and easy read, good for anyone who wants to stay updated without reading long articles.
+- **JavaScript Weekly**: https://javascriptweekly.com/. Free weekly email with JavaScript news, articles, and new projects, good for anyone who builds with JavaScript and wants to keep up.
 
 ## Best Tutorials
 
@@ -32,4 +33,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Khan Academy**: https://www.khanacademy.org. Free video lessons and practice exercises for math, science, and programming that anyone can learn at their own pace.
 
 ---
-Last updated: 2026-12-01.
+Last updated: 2026-12-02.
