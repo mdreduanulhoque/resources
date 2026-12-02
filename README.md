@@ -31,6 +31,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 
 - **The Odin Project**: https://www.theodinproject.com/. Free full stack web development curriculum with guided lessons and projects for people learning to build websites from scratch.
 - **Khan Academy**: https://www.khanacademy.org. Free video lessons and practice exercises for math, science, and programming that anyone can learn at their own pace.
+- **Codecademy**: https://www.codecademy.com/. Interactive coding lessons in your browser for Python, JavaScript, SQL, and more, good for beginners who want guided practice and structured career paths.
 
 ---
-Last updated: 2026-12-02.
+Last updated: 2026-12-03.
