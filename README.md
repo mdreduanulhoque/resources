@@ -7,6 +7,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **ChatGPT by OpenAI**: https://chat.openai.com. AI assistant for coding help, debugging, writing, brainstorming, and learning new topics. Free plan available.
 - **Claude by Anthropic**: https://claude.ai. AI assistant for coding help, writing, and working through hard problems. Free plan available.
 - **GitHub Copilot**: https://github.com/features/copilot. AI coding assistant that suggests code as you type in your editor and helps you understand and fix code. Free plan available, and verified students get the Student plan free.
+- **Gemini by Google**: https://gemini.google.com. Google AI assistant for writing, coding help, research, and working with files and images. Free plan available.
 
 ## Programming & Learning Resources
 
@@ -34,4 +35,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Codecademy**: https://www.codecademy.com/. Interactive coding lessons in your browser for Python, JavaScript, SQL, and more, good for beginners who want guided practice and structured career paths.
 
 ---
-Last updated: 2026-12-03.
+Last updated: 2026-12-04.
