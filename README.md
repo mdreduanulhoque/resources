@@ -22,6 +22,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Eloquent JavaScript**: https://eloquentjavascript.net/. Free online book by Marijn Haverbeke that teaches JavaScript from the basics to advanced topics with exercises and projects.
 - **Automate the Boring Stuff with Python**: https://automatetheboringstuff.com/. Free online book by Al Sweigart that teaches Python by writing small programs to handle everyday tasks like renaming files, working with spreadsheets, and sending emails.
 - **You Don't Know JS**: https://github.com/getify/You-Dont-Know-JS. Free online book series by Kyle Simpson that explains how JavaScript works under the hood, for people who want to understand the language deeply.
+- **Clean Code**: https://www.oreilly.com/library/view/clean-code-a/9780136083238/. Book by Robert C. Martin that teaches how to write code that is easy to read and easy to change, for programmers who want their code to stay clean as projects grow.
 
 ## Best Newsletters
 
@@ -36,4 +37,5 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Codecademy**: https://www.codecademy.com/. Interactive coding lessons in your browser for Python, JavaScript, SQL, and more, good for beginners who want guided practice and structured career paths.
 
 ---
-Last updated: 2026-12-05.
+Last updated: 2026-12-06.
+
