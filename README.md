@@ -25,6 +25,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Automate the Boring Stuff with Python**: https://automatetheboringstuff.com/. Free online book by Al Sweigart that teaches Python by writing small programs to handle everyday tasks like renaming files, working with spreadsheets, and sending emails.
 - **You Don't Know JS**: https://github.com/getify/You-Dont-Know-JS. Free online book series by Kyle Simpson that explains how JavaScript works under the hood, for people who want to understand the language deeply.
 - **Clean Code**: https://www.oreilly.com/library/view/clean-code-a/9780136083238/. Book by Robert C. Martin that teaches how to write code that is easy to read and easy to change, for programmers who want their code to stay clean as projects grow.
+- **The Pragmatic Programmer**: https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/. Book by Andrew Hunt and David Thomas that covers practical habits for writing better software, for programmers who want to improve how they work every day.
 
 ## Best Newsletters
 
@@ -41,4 +42,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **CS50 by Harvard University**: https://cs50.harvard.edu/. Free course on computer science with lectures, problem sets, and projects, good for beginners who want a strong start in programming.
 
 ---
-Last updated: 2026-12-10.
+Last updated: 2026-12-11.
