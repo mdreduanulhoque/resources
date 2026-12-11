@@ -33,6 +33,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Morning Brew**: https://www.morningbrew.com. Free daily email that covers business, tech, and finance news in a short and easy read, good for anyone who wants to stay updated without reading long articles.
 - **JavaScript Weekly**: https://javascriptweekly.com/. Free weekly email with JavaScript news, articles, and new projects, good for anyone who builds with JavaScript and wants to keep up.
 - **The Pragmatic Engineer**: https://newsletter.pragmaticengineer.com/. Free weekly email by Gergely Orosz about how Big Tech and startups build software, good for engineers who want practical lessons from real engineering teams.
+- **Python Weekly**: https://www.pythonweekly.com/. Free weekly email with Python news, articles, tutorials, and new projects, good for anyone who writes Python and wants to keep up.
 
 ## Best Tutorials
 
@@ -42,4 +43,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **CS50 by Harvard University**: https://cs50.harvard.edu/. Free course on computer science with lectures, problem sets, and projects, good for beginners who want a strong start in programming.
 
 ---
-Last updated: 2026-12-11.
+Last updated: 2026-12-12.
