@@ -9,6 +9,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **GitHub Copilot**: https://github.com/features/copilot. AI coding assistant that suggests code as you type in your editor and helps you understand and fix code. Free plan available, and verified students get the Student plan free.
 - **Gemini by Google**: https://gemini.google.com. Google AI assistant for writing, coding help, research, and working with files and images. Free plan available.
 - **Perplexity**: https://www.perplexity.ai. AI search assistant that answers questions with cited sources from the web, good for research and checking facts fast. Free plan available.
+- **Cursor**: https://cursor.com. AI code editor that reads your project files and helps you write, edit, and fix code, good for developers who want AI help inside their editor. Free plan available.
 
 ## Programming & Learning Resources
 
@@ -44,4 +45,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Full Stack Open**: https://fullstackopen.com/en/part0/general_info/. Free course from the University of Helsinki on modern web development with React and Node.js, for people who already know some JavaScript and want to build full stack apps.
 
 ---
-Last updated: 2026-12-13.
+Last updated: 2026-12-14.
