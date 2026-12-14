@@ -19,6 +19,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **LeetCode**: https://leetcode.com. Free coding practice with thousands of problems and weekly contests for people preparing for job interviews and sharpening problem solving skills.
 - **W3Schools**: https://www.w3schools.com/. Free tutorials and references for HTML, CSS, JavaScript, Python, and SQL with examples you can try in your browser, good for beginners who want quick practice.
 - **HackerRank**: https://www.hackerrank.com/. Free coding challenges, skill tests, and interview practice across many languages, good for people preparing for job interviews and sharpening problem solving skills.
+- **Exercism**: https://exercism.org/. Free coding exercises in many programming languages with feedback from mentors, good for people who want steady practice and to write cleaner code.
 
 ## Best Books for Learning
 
@@ -45,4 +46,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Full Stack Open**: https://fullstackopen.com/en/part0/general_info/. Free course from the University of Helsinki on modern web development with React and Node.js, for people who already know some JavaScript and want to build full stack apps.
 
 ---
-Last updated: 2026-12-14.
+Last updated: 2026-12-15.
