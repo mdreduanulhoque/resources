@@ -28,6 +28,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **You Don't Know JS**: https://github.com/getify/You-Dont-Know-JS. Free online book series by Kyle Simpson that explains how JavaScript works under the hood, for people who want to understand the language deeply.
 - **Clean Code**: https://www.oreilly.com/library/view/clean-code-a/9780136083238/. Book by Robert C. Martin that teaches how to write code that is easy to read and easy to change, for programmers who want their code to stay clean as projects grow.
 - **The Pragmatic Programmer**: https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/. Book by Andrew Hunt and David Thomas that covers practical habits for writing better software, for programmers who want to improve how they work every day.
+- **Grokking Algorithms**: https://www.manning.com/books/grokking-algorithms-second-edition. Illustrated book by Aditya Y. Bhargava that explains common algorithms with pictures and examples, for programmers who find algorithms hard to follow in plain text.
 
 ## Best Newsletters
 
@@ -46,4 +47,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Full Stack Open**: https://fullstackopen.com/en/part0/general_info/. Free course from the University of Helsinki on modern web development with React and Node.js, for people who already know some JavaScript and want to build full stack apps.
 
 ---
-Last updated: 2026-12-15.
+Last updated: 2026-12-16.
