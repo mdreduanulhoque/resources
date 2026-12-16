@@ -37,6 +37,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **JavaScript Weekly**: https://javascriptweekly.com/. Free weekly email with JavaScript news, articles, and new projects, good for anyone who builds with JavaScript and wants to keep up.
 - **The Pragmatic Engineer**: https://newsletter.pragmaticengineer.com/. Free weekly email by Gergely Orosz about how Big Tech and startups build software, good for engineers who want practical lessons from real engineering teams.
 - **Python Weekly**: https://www.pythonweekly.com/. Free weekly email with Python news, articles, tutorials, and new projects, good for anyone who writes Python and wants to keep up.
+- **The Rundown AI**: https://www.therundown.ai. Free daily email with short summaries of the main AI news and practical ways to use new AI tools, good for anyone who wants to keep up with AI in a few minutes each morning.
 
 ## Best Tutorials
 
@@ -47,4 +48,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Full Stack Open**: https://fullstackopen.com/en/part0/general_info/. Free course from the University of Helsinki on modern web development with React and Node.js, for people who already know some JavaScript and want to build full stack apps.
 
 ---
-Last updated: 2026-12-16.
+Last updated: 2026-12-17.
