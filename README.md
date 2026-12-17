@@ -46,6 +46,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Codecademy**: https://www.codecademy.com/. Interactive coding lessons in your browser for Python, JavaScript, SQL, and more, good for beginners who want guided practice and structured career paths.
 - **CS50 by Harvard University**: https://cs50.harvard.edu/. Free course on computer science with lectures, problem sets, and projects, good for beginners who want a strong start in programming.
 - **Full Stack Open**: https://fullstackopen.com/en/part0/general_info/. Free course from the University of Helsinki on modern web development with React and Node.js, for people who already know some JavaScript and want to build full stack apps.
+- **MIT OpenCourseWare**: https://ocw.mit.edu/. Free course materials from MIT with lecture notes, assignments, and exams, good for students who want to study a subject at their own pace.
 
 ---
-Last updated: 2026-12-17.
+Last updated: 2026-12-18.
