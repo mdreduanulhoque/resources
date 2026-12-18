@@ -10,6 +10,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Gemini by Google**: https://gemini.google.com. Google AI assistant for writing, coding help, research, and working with files and images. Free plan available.
 - **Perplexity**: https://www.perplexity.ai. AI search assistant that answers questions with cited sources from the web, good for research and checking facts fast. Free plan available.
 - **Cursor**: https://cursor.com. AI code editor that reads your project files and helps you write, edit, and fix code, good for developers who want AI help inside their editor. Free plan available.
+- **Hugging Face**: https://huggingface.co/. AI platform where people share models, datasets, and small demo apps, good for students and developers who want to try open models and learn how they work. Free plan available.
 
 ## Programming & Learning Resources
 
@@ -49,4 +50,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **MIT OpenCourseWare**: https://ocw.mit.edu/. Free course materials from MIT with lecture notes, assignments, and exams, good for students who want to study a subject at their own pace.
 
 ---
-Last updated: 2026-12-18.
+Last updated: 2026-12-19.
