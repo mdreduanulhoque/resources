@@ -41,6 +41,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **The Pragmatic Engineer**: https://newsletter.pragmaticengineer.com/. Free weekly email by Gergely Orosz about how Big Tech and startups build software, good for engineers who want practical lessons from real engineering teams.
 - **Python Weekly**: https://www.pythonweekly.com/. Free weekly email with Python news, articles, tutorials, and new projects, good for anyone who writes Python and wants to keep up.
 - **The Rundown AI**: https://www.therundown.ai. Free daily email with short summaries of the main AI news and practical ways to use new AI tools, good for anyone who wants to keep up with AI in a few minutes each morning.
+- **ByteByteGo Newsletter**: https://blog.bytebytego.com/. Weekly email that explains system design topics with diagrams, good for engineers who want to learn how large software systems are built.
 
 ## Best Tutorials
 
@@ -52,4 +53,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **MIT OpenCourseWare**: https://ocw.mit.edu/. Free course materials from MIT with lecture notes, assignments, and exams, good for students who want to study a subject at their own pace.
 
 ---
-Last updated: 2026-12-21.
+Last updated: 2026-12-22.
