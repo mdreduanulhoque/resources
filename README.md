@@ -52,5 +52,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Full Stack Open**: https://fullstackopen.com/en/part0/general_info/. Free course from the University of Helsinki on modern web development with React and Node.js, for people who already know some JavaScript and want to build full stack apps.
 - **MIT OpenCourseWare**: https://ocw.mit.edu/. Free course materials from MIT with lecture notes, assignments, and exams, good for students who want to study a subject at their own pace.
 
+- **Scrimba**: https://scrimba.com/. Interactive coding courses where you can pause a lesson and edit the code in your browser, good for beginners learning web development.
+
 ---
-Last updated: 2026-12-22.
+Last updated: 2026-12-23.
