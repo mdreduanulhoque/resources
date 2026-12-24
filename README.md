@@ -23,6 +23,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **HackerRank**: https://www.hackerrank.com/. Free coding challenges, skill tests, and interview practice across many languages, good for people preparing for job interviews and sharpening problem solving skills.
 - **Exercism**: https://exercism.org/. Free coding exercises in many programming languages with feedback from mentors, good for people who want steady practice and to write cleaner code.
 - **roadmap.sh**: https://roadmap.sh/. Free step by step learning paths for developer roles and skills, good for students who want to know what to learn next and in what order.
+- **GeeksforGeeks**: https://www.geeksforgeeks.org/. Free articles and practice problems on data structures, algorithms, and programming languages, good for students preparing for classes and coding interviews.
 
 ## Best Books for Learning
 
@@ -56,4 +57,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Scrimba**: https://scrimba.com/. Interactive coding courses where you can pause a lesson and edit the code in your browser, good for beginners learning web development.
 
 ---
-Last updated: 2026-12-24.
+Last updated: 2026-12-25.
