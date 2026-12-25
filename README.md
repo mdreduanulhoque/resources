@@ -34,6 +34,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **The Pragmatic Programmer**: https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/. Book by Andrew Hunt and David Thomas that covers practical habits for writing better software, for programmers who want to improve how they work every day.
 - **Grokking Algorithms**: https://www.manning.com/books/grokking-algorithms-second-edition. Illustrated book by Aditya Y. Bhargava that explains common algorithms with pictures and examples, for programmers who find algorithms hard to follow in plain text.
 - **Deep Learning**: https://www.deeplearningbook.org/. Free online book by Ian Goodfellow, Yoshua Bengio, and Aaron Courville that explains the maths and methods behind deep learning, for students who want a solid base in machine learning.
+- **Think Python**: https://greenteapress.com/wp/think-python-2e. Free online book by Allen B. Downey that teaches Python to beginners with exercises in each chapter.
 
 ## Best Newsletters
 
@@ -57,4 +58,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Scrimba**: https://scrimba.com/. Interactive coding courses where you can pause a lesson and edit the code in your browser, good for beginners learning web development.
 
 ---
-Last updated: 2026-12-25.
+Last updated: 2026-12-26.
