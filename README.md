@@ -45,6 +45,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Python Weekly**: https://www.pythonweekly.com/. Free weekly email with Python news, articles, tutorials, and new projects, good for anyone who writes Python and wants to keep up.
 - **The Rundown AI**: https://www.therundown.ai. Free daily email with short summaries of the main AI news and practical ways to use new AI tools, good for anyone who wants to keep up with AI in a few minutes each morning.
 - **ByteByteGo Newsletter**: https://blog.bytebytego.com/. Weekly email that explains system design topics with diagrams, good for engineers who want to learn how large software systems are built.
+- **Hacker Newsletter**: https://hackernewsletter.com/. Free weekly email with hand picked articles from Hacker News about programming and startups, good for anyone who wants the best links without checking the site every day.
 
 ## Best Tutorials
 
@@ -58,4 +59,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Scrimba**: https://scrimba.com/. Interactive coding courses where you can pause a lesson and edit the code in your browser, good for beginners learning web development.
 
 ---
-Last updated: 2026-12-26.
+Last updated: 2026-12-27.
