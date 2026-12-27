@@ -57,6 +57,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **MIT OpenCourseWare**: https://ocw.mit.edu/. Free course materials from MIT with lecture notes, assignments, and exams, good for students who want to study a subject at their own pace.
 
 - **Scrimba**: https://scrimba.com/. Interactive coding courses where you can pause a lesson and edit the code in your browser, good for beginners learning web development.
+- **Practical Deep Learning for Coders**: https://course.fast.ai/. Free course by fast.ai that teaches deep learning through coding projects, for programmers who want to build and deploy models with PyTorch.
 
 ---
-Last updated: 2026-12-27.
+Last updated: 2026-12-28.
