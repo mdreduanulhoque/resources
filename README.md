@@ -12,6 +12,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Cursor**: https://cursor.com. AI code editor that reads your project files and helps you write, edit, and fix code, good for developers who want AI help inside their editor. Free plan available.
 - **Hugging Face**: https://huggingface.co/. AI platform where people share models, datasets, and small demo apps, good for students and developers who want to try open models and learn how they work. Free plan available.
 - **Ollama**: https://ollama.com/. Free tool for downloading and running open AI models on your own computer, good for students and developers who want to try models without paying for an API.
+- **Grok by xAI**: https://grok.com/. AI assistant for writing, coding help, web search, and image generation, good for anyone who wants answers with current information. Free plan available.
 
 ## Programming & Learning Resources
 
@@ -60,4 +61,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Practical Deep Learning for Coders**: https://course.fast.ai/. Free course by fast.ai that teaches deep learning through coding projects, for programmers who want to build and deploy models with PyTorch.
 
 ---
-Last updated: 2026-12-28.
+Last updated: 2026-12-29.
