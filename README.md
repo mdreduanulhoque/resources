@@ -25,6 +25,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Exercism**: https://exercism.org/. Free coding exercises in many programming languages with feedback from mentors, good for people who want steady practice and to write cleaner code.
 - **roadmap.sh**: https://roadmap.sh/. Free step by step learning paths for developer roles and skills, good for students who want to know what to learn next and in what order.
 - **GeeksforGeeks**: https://www.geeksforgeeks.org/. Free articles and practice problems on data structures, algorithms, and programming languages, good for students preparing for classes and coding interviews.
+- **Kaggle**: https://www.kaggle.com/. Free platform with datasets, notebooks, and competitions for students and developers who want to practice machine learning with real data.
 
 ## Best Books for Learning
 
@@ -61,4 +62,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Practical Deep Learning for Coders**: https://course.fast.ai/. Free course by fast.ai that teaches deep learning through coding projects, for programmers who want to build and deploy models with PyTorch.
 
 ---
-Last updated: 2026-12-29.
+Last updated: 2026-12-30.
