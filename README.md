@@ -37,6 +37,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Grokking Algorithms**: https://www.manning.com/books/grokking-algorithms-second-edition. Illustrated book by Aditya Y. Bhargava that explains common algorithms with pictures and examples, for programmers who find algorithms hard to follow in plain text.
 - **Deep Learning**: https://www.deeplearningbook.org/. Free online book by Ian Goodfellow, Yoshua Bengio, and Aaron Courville that explains the maths and methods behind deep learning, for students who want a solid base in machine learning.
 - **Think Python**: https://greenteapress.com/wp/think-python-2e. Free online book by Allen B. Downey that teaches Python to beginners with exercises in each chapter.
+- **Refactoring**: https://www.martinfowler.com/books/refactoring.html. Book by Martin Fowler that shows how to improve existing code in small safe steps, for programmers who want to clean up code without changing what it does.
 
 ## Best Newsletters
 
@@ -62,4 +63,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Practical Deep Learning for Coders**: https://course.fast.ai/. Free course by fast.ai that teaches deep learning through coding projects, for programmers who want to build and deploy models with PyTorch.
 
 ---
-Last updated: 2026-12-30.
+Last updated: 2026-12-31.
