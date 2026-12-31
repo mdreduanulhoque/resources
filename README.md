@@ -49,6 +49,7 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **The Rundown AI**: https://www.therundown.ai. Free daily email with short summaries of the main AI news and practical ways to use new AI tools, good for anyone who wants to keep up with AI in a few minutes each morning.
 - **ByteByteGo Newsletter**: https://blog.bytebytego.com/. Weekly email that explains system design topics with diagrams, good for engineers who want to learn how large software systems are built.
 - **Hacker Newsletter**: https://hackernewsletter.com/. Free weekly email with hand picked articles from Hacker News about programming and startups, good for anyone who wants the best links without checking the site every day.
+- **The Batch**: https://www.deeplearning.ai/the-batch/. Free weekly email from DeepLearning.AI with AI news and a letter from Andrew Ng, good for students and developers who want to follow machine learning work.
 
 ## Best Tutorials
 
@@ -63,4 +64,4 @@ The best resources an IT person needs day to day: AI tools, learning resources, 
 - **Practical Deep Learning for Coders**: https://course.fast.ai/. Free course by fast.ai that teaches deep learning through coding projects, for programmers who want to build and deploy models with PyTorch.
 
 ---
-Last updated: 2026-12-31.
+Last updated: 2027-01-01.
